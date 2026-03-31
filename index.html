@@ -265,8 +265,14 @@ async function renderMap(counties, geojson) {
     text: tooltips,
     hoverinfo: 'text',
     colorscale: [
-      [0, '#0c1929'], [0.2, '#0d3b66'], [0.4, '#1a5fb4'],
-      [0.6, '#2563eb'], [0.8, '#60a5fa'], [1, '#bfdbfe']
+      [0,    '#1a1a2e'],
+      [0.15, '#16213e'],
+      [0.3,  '#0f3460'],
+      [0.45, '#1a6fb5'],
+      [0.6,  '#53d8a8'],
+      [0.75, '#f5e642'],
+      [0.9,  '#e94560'],
+      [1,    '#ff6b9d']
     ],
     colorbar: {
       title: { text: 'AI Exposure', font: { color: '#8899aa', size: 12 } },
@@ -277,9 +283,9 @@ async function renderMap(counties, geojson) {
       bgcolor: 'rgba(15,25,35,0.8)',
       bordercolor: '#2a3a4a', borderwidth: 1,
     },
-    marker: { line: { color: '#2a3a4a', width: 0.5 } },
-    zmin: 0.25,
-    zmax: 0.58,
+    marker: { line: { color: '#1a2a3a', width: 0.5 } },
+    zmin: 0.33,
+    zmax: 0.55,
   };
 
   const layout = {
